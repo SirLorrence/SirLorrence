@@ -8,7 +8,7 @@
 
  ### How I tag my repos
 
-- **artisanal** - Every line typed by me (hand written) 
+- **artisanal-programming** - Every line typed by me (hand written) 
 - **ai-assisted**- I design and write some of the code, an agent fills in pieces (mostly on the languages i dont want to work in) 
 - **agent-built** - I write the architecture, an agent writes the code
 
