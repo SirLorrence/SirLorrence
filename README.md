@@ -12,6 +12,8 @@
 - **ai-assisted**- I design and write some of the code, an agent fills in pieces (mostly on the languages i dont want to work in) 
 - **agent-built** - I write the architecture, an agent writes the code
 
+> If the commit/PR has "BMO", its my AI/Agent work (+me sometimes) - if its just my user then its me 
+
 <details>
 <summary>More about my coding knowledge</summary>
 
